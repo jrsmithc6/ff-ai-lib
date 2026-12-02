@@ -2,8 +2,8 @@
 
 League: Man vs Machine AI edition
 League ID: 1402459237195448320
-Season: 2026 | Week: 12 | Status: in_season
-Generated: 2026-11-24T23:29:21.540919+00:00
+Season: 2026 | Week: 13 | Status: in_season
+Generated: 2026-12-02T12:28:40.471597+00:00
 
 ## Operating rules
 
@@ -70,7 +70,7 @@ Settings:
 ```json
 {
   "best_ball": 0,
-  "last_report": 11,
+  "last_report": 12,
   "waiver_budget": 100,
   "disable_adds": 0,
   "capacity_override": 1,
@@ -87,7 +87,7 @@ Settings:
   "playoff_type": 0,
   "taxi_slots": 0,
   "sub_start_time_eligibility": 0,
-  "last_scored_leg": 11,
+  "last_scored_leg": 12,
   "daily_waivers_days": 5461,
   "sub_lock_if_starter_active": 0,
   "playoff_week_start": 15,
@@ -116,7 +116,7 @@ Settings:
   "trade_review_days": 2,
   "bench_lock": 0,
   "offseason_adds": 0,
-  "leg": 11,
+  "leg": 13,
   "reserve_slots": 1,
   "reserve_allow_cov": 0,
   "daily_waivers_last_ran": 8
@@ -144,18 +144,18 @@ Manager identities below were supplied by Jacoby; team names and ownership come 
 Record and roster settings:
 ```json
 {
-  "fpts": 1309,
-  "fpts_against": 1358,
-  "fpts_against_decimal": 40,
-  "fpts_decimal": 60,
+  "fpts": 1457,
+  "fpts_against": 1464,
+  "fpts_against_decimal": 30,
+  "fpts_decimal": 0,
   "losses": 6,
-  "ppts": 1620,
-  "ppts_decimal": 56,
+  "ppts": 1794,
+  "ppts_decimal": 46,
   "ties": 0,
   "total_moves": 0,
   "waiver_budget_used": 0,
   "waiver_position": 3,
-  "wins": 5
+  "wins": 6
 }
 ```
 
@@ -164,9 +164,9 @@ Starters:
 - RB: Ashton Jeanty [12527] (RB, LV)
 - RB: D'Andre Swift [6790] (RB, CHI)
 - WR: Amon-Ra St. Brown [7547] (WR, DET)
-- WR: Jalen Coker [11646] (WR, CAR, Questionable)
+- WR: Jalen Coker [11646] (WR, CAR)
 - TE: Tyler Warren [12518] (TE, IND)
-- FLEX: Kenneth Walker III [8151] (RB, KC, Out)
+- FLEX: Kenneth Walker III [8151] (RB, KC)
 - FLEX: Javonte Williams [7588] (RB, DAL)
 - DEF: Baltimore Ravens [BAL] (DEF, BAL)
 
@@ -193,13 +193,13 @@ Taxi: None
 Record and roster settings:
 ```json
 {
-  "fpts": 967,
-  "fpts_against": 1332,
-  "fpts_against_decimal": 34,
-  "fpts_decimal": 42,
-  "losses": 10,
-  "ppts": 1415,
-  "ppts_decimal": 58,
+  "fpts": 1021,
+  "fpts_against": 1424,
+  "fpts_against_decimal": 58,
+  "fpts_decimal": 72,
+  "losses": 11,
+  "ppts": 1496,
+  "ppts_decimal": 48,
   "ties": 0,
   "total_moves": 0,
   "waiver_budget_used": 0,
@@ -213,13 +213,13 @@ Starters:
 - RB: Saquon Barkley [4866] (RB, PHI, Questionable)
 - RB: Breece Hall [8155] (RB, NYJ)
 - WR: Puka Nacua [9493] (WR, LAR, IR)
-- WR: Drake London [8112] (WR, ATL, Questionable)
+- WR: Drake London [8112] (WR, ATL)
 - TE: George Kittle [4217] (TE, SF)
 - FLEX: Jameson Williams [8148] (WR, DET)
 - FLEX: Terry McLaurin [5927] (WR, WAS, IR)
 - DEF: Denver Broncos [DEN] (DEF, DEN)
 
-Bench: Woody Marks [12474] (RB, HOU, Out); Courtland Sutton [5045] (WR, DEN); Kyler Murray [5849] (QB, MIN, Out); Tony Pollard [5967] (RB, TEN); J.K. Dobbins [6806] (RB, DEN, Out); Isaiah Likely [8131] (TE, NYG); Rachaad White [8136] (RB, WAS)
+Bench: Woody Marks [12474] (RB, HOU); Courtland Sutton [5045] (WR, DEN); Kyler Murray [5849] (QB, MIN); Tony Pollard [5967] (RB, TEN); J.K. Dobbins [6806] (RB, DEN); Isaiah Likely [8131] (TE, NYG); Rachaad White [8136] (RB, WAS)
 
 Reserve: None
 
@@ -242,13 +242,13 @@ Taxi: None
 Record and roster settings:
 ```json
 {
-  "fpts": 1352,
-  "fpts_against": 1140,
-  "fpts_against_decimal": 48,
-  "fpts_decimal": 38,
-  "losses": 2,
-  "ppts": 1545,
-  "ppts_decimal": 48,
+  "fpts": 1458,
+  "fpts_against": 1287,
+  "fpts_against_decimal": 88,
+  "fpts_decimal": 28,
+  "losses": 3,
+  "ppts": 1672,
+  "ppts_decimal": 58,
   "ties": 0,
   "total_moves": 0,
   "waiver_budget_used": 0,
@@ -268,7 +268,7 @@ Starters:
 - FLEX: Tetairoa McMillan [12526] (WR, CAR)
 - DEF: Jacksonville Jaguars [JAX] (DEF, JAX)
 
-Bench: TreVeyon Henderson [12529] (RB, NE, IR); Kaelon Black [13414] (RB, SF); Chris Godwin Jr. [4037] (WR, TB); Josh Jacobs [5850] (RB, GB, Out); Rico Dowdle [7021] (RB, PIT); Jordan Mason [8408] (RB, MIN); Zay Flowers [9997] (WR, BAL)
+Bench: TreVeyon Henderson [12529] (RB, NE, IR); Kaelon Black [13414] (RB, SF); Chris Godwin Jr. [4037] (WR, TB); Josh Jacobs [5850] (RB, GB, Questionable); Rico Dowdle [7021] (RB, PIT); Jordan Mason [8408] (RB, MIN); Zay Flowers [9997] (WR, BAL)
 
 Reserve: James Conner [4137] (RB, ARI, IR)
 
@@ -291,18 +291,18 @@ Taxi: None
 Record and roster settings:
 ```json
 {
-  "fpts": 949,
-  "fpts_against": 1335,
-  "fpts_against_decimal": 94,
-  "fpts_decimal": 70,
+  "fpts": 1040,
+  "fpts_against": 1383,
+  "fpts_against_decimal": 74,
+  "fpts_decimal": 2,
   "losses": 8,
-  "ppts": 1354,
-  "ppts_decimal": 0,
+  "ppts": 1491,
+  "ppts_decimal": 82,
   "ties": 0,
   "total_moves": 0,
   "waiver_budget_used": 0,
   "waiver_position": 7,
-  "wins": 3
+  "wins": 4
 }
 ```
 
@@ -313,11 +313,11 @@ Starters:
 - WR: Adonai Mitchell [11625] (WR, NYJ)
 - WR: Garrett Wilson [8146] (WR, NYJ)
 - TE: Oronde Gadsden [12493] (TE, LAC)
-- FLEX: DJ Moore [4983] (WR, BUF, Questionable)
+- FLEX: DJ Moore [4983] (WR, BUF)
 - FLEX: Josh Downs [9500] (WR, KC)
 - DEF: Green Bay Packers [GB] (DEF, GB)
 
-Bench: Tre Tucker [10213] (WR, LV); Brock Bowers [11604] (TE, LV, Out); Tre' Harris [12509] (WR, LAC); De'Zhaun Stribling [13417] (WR, SF, IR); A.J. Brown [5859] (WR, NE, Out); Tyler Allgeier [8132] (RB, ARI); Pittsburgh Steelers [PIT] (DEF, PIT)
+Bench: Tre Tucker [10213] (WR, LV); Brock Bowers [11604] (TE, LV, Out); Tre' Harris [12509] (WR, LAC); De'Zhaun Stribling [13417] (WR, SF, IR); A.J. Brown [5859] (WR, NE, IR); Tyler Allgeier [8132] (RB, ARI); Pittsburgh Steelers [PIT] (DEF, PIT)
 
 Reserve: Tank Dell [9502] (WR, HOU)
 
@@ -340,13 +340,13 @@ Taxi: None
 Record and roster settings:
 ```json
 {
-  "fpts": 1463,
-  "fpts_against": 998,
-  "fpts_against_decimal": 6,
-  "fpts_decimal": 60,
-  "losses": 2,
-  "ppts": 1851,
-  "ppts_decimal": 80,
+  "fpts": 1588,
+  "fpts_against": 1176,
+  "fpts_against_decimal": 2,
+  "fpts_decimal": 4,
+  "losses": 3,
+  "ppts": 2025,
+  "ppts_decimal": 54,
   "ties": 0,
   "total_moves": 0,
   "waiver_budget_used": 0,
@@ -356,17 +356,17 @@ Record and roster settings:
 ```
 
 Starters:
-- QB: Joe Burrow [6770] (QB, CIN)
+- QB: Joe Burrow [6770] (QB, CIN, Questionable)
 - RB: James Cook III [8138] (RB, BUF)
 - RB: Bucky Irving [11584] (RB, TB)
 - WR: Justin Jefferson [6794] (WR, MIN)
 - WR: George Pickens [8137] (WR, DAL)
 - TE: Trey McBride [8130] (TE, ARI)
-- FLEX: Tee Higgins [6801] (WR, CIN)
+- FLEX: Tee Higgins [6801] (WR, CIN, Questionable)
 - FLEX: Jaylen Waddle [7526] (WR, DEN)
 - DEF: Tampa Bay Buccaneers [TB] (DEF, TB)
 
-Bench: Dallas Goedert [5022] (TE, PHI, Questionable); DK Metcalf [5846] (WR, PIT); Chuba Hubbard [7594] (RB, CAR); Jaylen Warren [8228] (RB, PIT); Rashid Shaheed [8676] (WR, SEA); Jordan Addison [9756] (WR, MIN, Out); Houston Texans [HOU] (DEF, HOU)
+Bench: Dallas Goedert [5022] (TE, PHI, Questionable); DK Metcalf [5846] (WR, PIT); Chuba Hubbard [7594] (RB, CAR); Jaylen Warren [8228] (RB, PIT); Rashid Shaheed [8676] (WR, SEA); Jordan Addison [9756] (WR, MIN, Questionable); Houston Texans [HOU] (DEF, HOU)
 
 Reserve: None
 
@@ -389,33 +389,33 @@ Taxi: None
 Record and roster settings:
 ```json
 {
-  "fpts": 1463,
-  "fpts_against": 1225,
-  "fpts_against_decimal": 98,
-  "fpts_decimal": 32,
+  "fpts": 1641,
+  "fpts_against": 1350,
+  "fpts_against_decimal": 42,
+  "fpts_decimal": 28,
   "losses": 4,
-  "ppts": 1674,
-  "ppts_decimal": 80,
+  "ppts": 1857,
+  "ppts_decimal": 66,
   "ties": 0,
   "total_moves": 0,
   "waiver_budget_used": 0,
   "waiver_position": 8,
-  "wins": 7
+  "wins": 8
 }
 ```
 
 Starters:
-- QB: Patrick Mahomes [4046] (QB, KC)
+- QB: Brock Purdy [8183] (QB, SF, Questionable)
 - RB: Jahmyr Gibbs [9221] (RB, DET)
 - RB: Bhayshul Tuten [12490] (RB, JAX, Questionable)
 - WR: Luther Burden III [12519] (WR, CHI)
 - WR: Nico Collins [7569] (WR, HOU)
 - TE: Travis Kelce [1466] (TE, KC)
-- FLEX: Chase Brown [9224] (RB, CIN)
 - FLEX: Rashee Rice [10229] (WR, KC)
-- DEF: Detroit Lions [DET] (DEF, DET)
+- FLEX: DeVonta Smith [7525] (WR, PHI, Questionable)
+- DEF: Minnesota Vikings [MIN] (DEF, MIN)
 
-Bench: Chimere Dike [12540] (WR, TEN); Jordyn Tyson [13281] (WR, NO); Denzel Boston [13346] (WR, CLE, Questionable); Seth McGowan [13424] (RB, IND, Out); DeVonta Smith [7525] (WR, PHI); Brock Purdy [8183] (QB, SF); Minnesota Vikings [MIN] (DEF, MIN)
+Bench: Chris Rodriguez Jr. [10219] (RB, JAX); Chimere Dike [12540] (WR, TEN); Jordyn Tyson [13281] (WR, NO); Denzel Boston [13346] (WR, CLE, Questionable); Patrick Mahomes [4046] (QB, KC); Chase Brown [9224] (RB, CIN); Detroit Lions [DET] (DEF, DET)
 
 Reserve: Omar Cooper Jr. [13276] (WR, NYJ, Out)
 
@@ -438,13 +438,13 @@ Taxi: None
 Record and roster settings:
 ```json
 {
-  "fpts": 910,
-  "fpts_against": 1174,
-  "fpts_against_decimal": 14,
-  "fpts_decimal": 26,
-  "losses": 9,
-  "ppts": 1303,
-  "ppts_decimal": 70,
+  "fpts": 958,
+  "fpts_against": 1264,
+  "fpts_against_decimal": 46,
+  "fpts_decimal": 6,
+  "losses": 10,
+  "ppts": 1380,
+  "ppts_decimal": 80,
   "ties": 0,
   "total_moves": 0,
   "waiver_budget_used": 0,
@@ -455,16 +455,16 @@ Record and roster settings:
 
 Starters:
 - QB: Lamar Jackson [4881] (QB, BAL, IR)
-- RB: Derrick Henry [3198] (RB, BAL, Questionable)
+- RB: Derrick Henry [3198] (RB, BAL)
 - RB: De'Von Achane [9226] (RB, MIA, IR)
 - WR: Ja'Marr Chase [7564] (WR, CIN)
 - WR: Ladd McConkey [11635] (WR, LAC)
-- TE: Sam LaPorta [10859] (TE, DET, Questionable)
+- TE: Sam LaPorta [10859] (TE, DET)
 - FLEX: David Montgomery [5892] (RB, HOU)
 - FLEX: Quinshon Judkins [12512] (RB, CLE)
 - DEF: Los Angeles Rams [LAR] (DEF, LAR)
 
-Bench: Dalton Kincaid [10236] (TE, BUF, Out); Brian Thomas Jr. [11631] (WR, JAX); RJ Harvey [12489] (RB, DEN, IR); Jaxson Dart [12508] (QB, NYG, IR); Davante Adams [2133] (WR, LAR, IR); Alec Pierce [8142] (WR, IND, IR); Christian Watson [8167] (WR, GB)
+Bench: Dalton Kincaid [10236] (TE, BUF); Brian Thomas Jr. [11631] (WR, JAX); RJ Harvey [12489] (RB, DEN, IR); Jaxson Dart [12508] (QB, NYG, IR); Davante Adams [2133] (WR, LAR, IR); Alec Pierce [8142] (WR, IND, IR); Christian Watson [8167] (WR, GB, Questionable)
 
 Reserve: None
 
@@ -487,18 +487,18 @@ Taxi: None
 Record and roster settings:
 ```json
 {
-  "fpts": 1383,
-  "fpts_against": 1234,
-  "fpts_against_decimal": 82,
-  "fpts_decimal": 88,
+  "fpts": 1476,
+  "fpts_against": 1289,
+  "fpts_against_decimal": 12,
+  "fpts_decimal": 12,
   "losses": 3,
-  "ppts": 1675,
-  "ppts_decimal": 92,
+  "ppts": 1872,
+  "ppts_decimal": 96,
   "ties": 0,
   "total_moves": 0,
   "waiver_budget_used": 0,
   "waiver_position": 5,
-  "wins": 8
+  "wins": 9
 }
 ```
 
@@ -508,9 +508,9 @@ Starters:
 - RB: Samaje Perine [4147] (RB, CIN)
 - WR: CeeDee Lamb [6786] (WR, DAL)
 - WR: Stefon Diggs [2449] (WR, WAS)
-- TE: Colston Loveland [12517] (TE, CHI)
+- TE: Colston Loveland [12517] (TE, CHI, Out)
 - FLEX: Mike Evans [2216] (WR, SF)
-- FLEX: Parker Washington [9487] (WR, JAX)
+- FLEX: Parker Washington [9487] (WR, JAX, Questionable)
 - DEF: Cincinnati Bengals [CIN] (DEF, CIN)
 
 Bench: Blake Corum [11586] (RB, LAR); Rome Odunze [11620] (WR, CHI); Harold Fannin Jr. [12506] (TE, CLE); Carnell Tate [13279] (WR, TEN); Jeremiyah Love [13287] (RB, ARI, IR); Rhamondre Stevenson [7611] (RB, NE); Kyren Williams [8150] (RB, LAR, Questionable)
@@ -546,7 +546,7 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
     ],
     "roster_id": 1,
     "custom_points": null,
-    "matchup_id": 2,
+    "matchup_id": 1,
     "starters": [
       "11564",
       "12527",
@@ -610,9 +610,29 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
     ],
     "roster_id": 2,
     "custom_points": null,
-    "matchup_id": 4,
-    "starters": null,
-    "starters_points": [],
+    "matchup_id": 3,
+    "starters": [
+      "6904",
+      "4866",
+      "8155",
+      "9493",
+      "8112",
+      "4217",
+      "8148",
+      "5927",
+      "DEN"
+    ],
+    "starters_points": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
     "players_points": {
       "12474": 0.0,
       "4217": 0.0,
@@ -655,7 +675,7 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
     ],
     "roster_id": 3,
     "custom_points": null,
-    "matchup_id": 2,
+    "matchup_id": 3,
     "starters": [
       "11566",
       "4034",
@@ -786,7 +806,7 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
     ],
     "roster_id": 5,
     "custom_points": null,
-    "matchup_id": 3,
+    "matchup_id": 2,
     "starters": [
       "6770",
       "8138",
@@ -831,6 +851,7 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
   {
     "points": 0.0,
     "players": [
+      "10219",
       "10229",
       "12490",
       "12519",
@@ -838,7 +859,6 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
       "13276",
       "13281",
       "13346",
-      "13424",
       "1466",
       "4046",
       "7525",
@@ -851,17 +871,17 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
     ],
     "roster_id": 6,
     "custom_points": null,
-    "matchup_id": 3,
+    "matchup_id": 4,
     "starters": [
-      "4046",
+      "8183",
       "9221",
       "12490",
       "12519",
       "7569",
       "1466",
-      "9224",
       "10229",
-      "DET"
+      "7525",
+      "MIN"
     ],
     "starters_points": [
       0.0,
@@ -875,6 +895,7 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
       0.0
     ],
     "players_points": {
+      "10219": 0.0,
       "10229": 0.0,
       "12490": 0.0,
       "12519": 0.0,
@@ -882,7 +903,6 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
       "13276": 0.0,
       "13281": 0.0,
       "13346": 0.0,
-      "13424": 0.0,
       "1466": 0.0,
       "4046": 0.0,
       "7525": 0.0,
@@ -916,9 +936,29 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
     ],
     "roster_id": 7,
     "custom_points": null,
-    "matchup_id": 1,
-    "starters": null,
-    "starters_points": [],
+    "matchup_id": 2,
+    "starters": [
+      "4881",
+      "3198",
+      "9226",
+      "7564",
+      "11635",
+      "10859",
+      "5892",
+      "12512",
+      "LAR"
+    ],
+    "starters_points": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
     "players_points": {
       "10236": 0.0,
       "10859": 0.0,
@@ -963,13 +1003,13 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
     "matchup_id": 4,
     "starters": [
       "4984",
-      "6813",
-      "4147",
+      "8150",
+      "7611",
       "6786",
       "2449",
-      "12517",
+      "12506",
       "2216",
-      "9487",
+      "11586",
       "CIN"
     ],
     "starters_points": [
@@ -1010,56 +1050,56 @@ Records with the same non-null matchup_id are opponents. custom_points, when set
 []
 ```
 
-## Previous week (11) — waiver research context
+## Previous week (12) — waiver research context
 Scores as reported by Sleeper; later corrections may occur.
 ```json
 [
   {
     "roster_id": 1,
-    "matchup_id": 3,
-    "points": 99.5,
+    "matchup_id": 2,
+    "points": 147.4,
     "custom_points": null
   },
   {
     "roster_id": 2,
     "matchup_id": 4,
-    "points": 84.2,
+    "points": 54.3,
     "custom_points": null
   },
   {
     "roster_id": 3,
-    "matchup_id": 1,
-    "points": 92.06,
+    "matchup_id": 2,
+    "points": 105.9,
     "custom_points": null
   },
   {
     "roster_id": 4,
     "matchup_id": 1,
-    "points": 67.24,
+    "points": 90.32,
     "custom_points": null
   },
   {
     "roster_id": 5,
-    "matchup_id": 4,
-    "points": 129.8,
+    "matchup_id": 3,
+    "points": 124.44,
     "custom_points": null
   },
   {
     "roster_id": 6,
-    "matchup_id": 2,
-    "points": 129.46,
+    "matchup_id": 3,
+    "points": 177.96,
     "custom_points": null
   },
   {
     "roster_id": 7,
-    "matchup_id": 2,
-    "points": 72.5,
+    "matchup_id": 1,
+    "points": 47.8,
     "custom_points": null
   },
   {
     "roster_id": 8,
-    "matchup_id": 3,
-    "points": 129.36,
+    "matchup_id": 4,
+    "points": 92.24,
     "custom_points": null
   }
 ]
@@ -1067,125 +1107,7 @@ Scores as reported by Sleeper; later corrections may occur.
 
 Previous-week transactions:
 ```json
-[
-  {
-    "status": "complete",
-    "type": "free_agent",
-    "metadata": null,
-    "created": 1795392376648,
-    "settings": null,
-    "leg": 11,
-    "draft_picks": [],
-    "creator": "1402895654463807488",
-    "transaction_id": "1430382936733016064",
-    "adds": {
-      "4147": 8
-    },
-    "drops": {
-      "421": 8
-    },
-    "consenter_ids": [
-      8
-    ],
-    "roster_ids": [
-      8
-    ],
-    "status_updated": 1795392376648,
-    "waiver_budget": []
-  },
-  {
-    "status": "complete",
-    "type": "free_agent",
-    "metadata": null,
-    "created": 1795368012596,
-    "settings": null,
-    "leg": 11,
-    "draft_picks": [],
-    "creator": "994670168720617472",
-    "transaction_id": "1430280746492243968",
-    "adds": {
-      "12540": 6
-    },
-    "drops": null,
-    "consenter_ids": [
-      6
-    ],
-    "roster_ids": [
-      6
-    ],
-    "status_updated": 1795368012596,
-    "waiver_budget": []
-  },
-  {
-    "status": "complete",
-    "type": "free_agent",
-    "metadata": null,
-    "created": 1795057627340,
-    "settings": null,
-    "leg": 11,
-    "draft_picks": [],
-    "creator": "994670168720617472",
-    "transaction_id": "1428978896371478528",
-    "adds": {
-      "DET": 6
-    },
-    "drops": null,
-    "consenter_ids": [
-      6
-    ],
-    "roster_ids": [
-      6
-    ],
-    "status_updated": 1795057627340,
-    "waiver_budget": []
-  },
-  {
-    "status": "complete",
-    "type": "free_agent",
-    "metadata": null,
-    "created": 1795057618760,
-    "settings": null,
-    "leg": 11,
-    "draft_picks": [],
-    "creator": "994670168720617472",
-    "transaction_id": "1428978860380127232",
-    "adds": null,
-    "drops": {
-      "6130": 6
-    },
-    "consenter_ids": [
-      6
-    ],
-    "roster_ids": [
-      6
-    ],
-    "status_updated": 1795057618760,
-    "waiver_budget": []
-  },
-  {
-    "status": "complete",
-    "type": "free_agent",
-    "metadata": null,
-    "created": 1795057606398,
-    "settings": null,
-    "leg": 11,
-    "draft_picks": [],
-    "creator": "994670168720617472",
-    "transaction_id": "1428978808534368256",
-    "adds": null,
-    "drops": {
-      "11579": 6
-    },
-    "consenter_ids": [
-      6
-    ],
-    "roster_ids": [
-      6
-    ],
-    "status_updated": 1795057606398,
-    "waiver_budget": []
-  }
-]
+[]
 ```
 
 ## Traded future picks
@@ -1257,12 +1179,6 @@ Complete draft picks and the referenced player dictionary are in snapshot.json.
 
 ## Transaction player names
 
-- Audric Estime [11579] (RB, NO, Out)
-- Chimere Dike [12540] (WR, TEN)
-- Samaje Perine [4147] (RB, CIN)
-- Matthew Stafford [421] (QB, LAR)
-- Devin Singletary [6130] (RB, NYG)
-- Detroit Lions [DET] (DEF, DET)
 
 ## Data limitations
 
@@ -1274,17 +1190,17 @@ Complete draft picks and the referenced player dictionary are in snapshot.json.
 ## Source fetch times
 ```json
 {
-  "https://api.sleeper.app/v1/league/1402459237195448320": "2026-11-24T23:29:19.375375+00:00",
-  "https://api.sleeper.app/v1/state/nfl": "2026-11-24T23:29:19.402366+00:00",
-  "https://api.sleeper.app/v1/league/1402459237195448320/users": "2026-11-24T23:29:19.510006+00:00",
-  "https://api.sleeper.app/v1/league/1402459237195448320/rosters": "2026-11-24T23:29:19.661609+00:00",
-  "https://api.sleeper.app/v1/league/1402459237195448320/matchups/12": "2026-11-24T23:29:19.797689+00:00",
-  "https://api.sleeper.app/v1/league/1402459237195448320/transactions/12": "2026-11-24T23:29:19.929175+00:00",
-  "https://api.sleeper.app/v1/league/1402459237195448320/matchups/11": "2026-11-24T23:29:20.063913+00:00",
-  "https://api.sleeper.app/v1/league/1402459237195448320/transactions/11": "2026-11-24T23:29:20.202471+00:00",
-  "https://api.sleeper.app/v1/league/1402459237195448320/traded_picks": "2026-11-24T23:29:20.333665+00:00",
-  "https://api.sleeper.app/v1/league/1402459237195448320/drafts": "2026-11-24T23:29:20.450278+00:00",
-  "https://api.sleeper.app/v1/draft/1402459239049379840/picks": "2026-11-24T23:29:20.615440+00:00",
-  "https://api.sleeper.app/v1/players/nfl": "2026-11-24T23:29:20.972057+00:00"
+  "https://api.sleeper.app/v1/league/1402459237195448320": "2026-12-02T12:28:38.371504+00:00",
+  "https://api.sleeper.app/v1/state/nfl": "2026-12-02T12:28:38.404770+00:00",
+  "https://api.sleeper.app/v1/league/1402459237195448320/users": "2026-12-02T12:28:38.474134+00:00",
+  "https://api.sleeper.app/v1/league/1402459237195448320/rosters": "2026-12-02T12:28:38.567244+00:00",
+  "https://api.sleeper.app/v1/league/1402459237195448320/matchups/13": "2026-12-02T12:28:38.651812+00:00",
+  "https://api.sleeper.app/v1/league/1402459237195448320/transactions/13": "2026-12-02T12:28:38.726904+00:00",
+  "https://api.sleeper.app/v1/league/1402459237195448320/matchups/12": "2026-12-02T12:28:38.815706+00:00",
+  "https://api.sleeper.app/v1/league/1402459237195448320/transactions/12": "2026-12-02T12:28:38.890724+00:00",
+  "https://api.sleeper.app/v1/league/1402459237195448320/traded_picks": "2026-12-02T12:28:38.955886+00:00",
+  "https://api.sleeper.app/v1/league/1402459237195448320/drafts": "2026-12-02T12:28:39.031333+00:00",
+  "https://api.sleeper.app/v1/draft/1402459239049379840/picks": "2026-12-02T12:28:39.156753+00:00",
+  "https://api.sleeper.app/v1/players/nfl": "2026-12-02T12:28:39.619473+00:00"
 }
 ```
