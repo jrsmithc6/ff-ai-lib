@@ -2,22 +2,22 @@
   "schema_version": 1,
   "source_of_truth": "Sleeper",
   "league_id": "1402459237195448320",
-  "collection_started_at": "2026-12-02T12:28:38.405147+00:00",
-  "generated_at": "2026-12-02T12:28:40.471597+00:00",
-  "week": 13,
+  "collection_started_at": "2026-12-09T00:43:29.136898+00:00",
+  "generated_at": "2026-12-09T00:43:31.004643+00:00",
+  "week": 14,
   "sources": {
-    "https://api.sleeper.app/v1/league/1402459237195448320": "2026-12-02T12:28:38.371504+00:00",
-    "https://api.sleeper.app/v1/state/nfl": "2026-12-02T12:28:38.404770+00:00",
-    "https://api.sleeper.app/v1/league/1402459237195448320/users": "2026-12-02T12:28:38.474134+00:00",
-    "https://api.sleeper.app/v1/league/1402459237195448320/rosters": "2026-12-02T12:28:38.567244+00:00",
-    "https://api.sleeper.app/v1/league/1402459237195448320/matchups/13": "2026-12-02T12:28:38.651812+00:00",
-    "https://api.sleeper.app/v1/league/1402459237195448320/transactions/13": "2026-12-02T12:28:38.726904+00:00",
-    "https://api.sleeper.app/v1/league/1402459237195448320/matchups/12": "2026-12-02T12:28:38.815706+00:00",
-    "https://api.sleeper.app/v1/league/1402459237195448320/transactions/12": "2026-12-02T12:28:38.890724+00:00",
-    "https://api.sleeper.app/v1/league/1402459237195448320/traded_picks": "2026-12-02T12:28:38.955886+00:00",
-    "https://api.sleeper.app/v1/league/1402459237195448320/drafts": "2026-12-02T12:28:39.031333+00:00",
-    "https://api.sleeper.app/v1/draft/1402459239049379840/picks": "2026-12-02T12:28:39.156753+00:00",
-    "https://api.sleeper.app/v1/players/nfl": "2026-12-02T12:28:39.619473+00:00"
+    "https://api.sleeper.app/v1/league/1402459237195448320": "2026-12-09T00:43:29.101861+00:00",
+    "https://api.sleeper.app/v1/state/nfl": "2026-12-09T00:43:29.136664+00:00",
+    "https://api.sleeper.app/v1/league/1402459237195448320/users": "2026-12-09T00:43:29.212171+00:00",
+    "https://api.sleeper.app/v1/league/1402459237195448320/rosters": "2026-12-09T00:43:29.295756+00:00",
+    "https://api.sleeper.app/v1/league/1402459237195448320/matchups/14": "2026-12-09T00:43:29.444253+00:00",
+    "https://api.sleeper.app/v1/league/1402459237195448320/transactions/14": "2026-12-09T00:43:29.515556+00:00",
+    "https://api.sleeper.app/v1/league/1402459237195448320/matchups/13": "2026-12-09T00:43:29.609877+00:00",
+    "https://api.sleeper.app/v1/league/1402459237195448320/transactions/13": "2026-12-09T00:43:29.682691+00:00",
+    "https://api.sleeper.app/v1/league/1402459237195448320/traded_picks": "2026-12-09T00:43:29.760021+00:00",
+    "https://api.sleeper.app/v1/league/1402459237195448320/drafts": "2026-12-09T00:43:29.831442+00:00",
+    "https://api.sleeper.app/v1/draft/1402459239049379840/picks": "2026-12-09T00:43:29.953491+00:00",
+    "https://api.sleeper.app/v1/players/nfl": "2026-12-09T00:43:30.331824+00:00"
   },
   "league": {
     "name": "Man vs Machine AI edition",
@@ -28,7 +28,7 @@
     },
     "settings": {
       "best_ball": 0,
-      "last_report": 12,
+      "last_report": 13,
       "waiver_budget": 100,
       "disable_adds": 0,
       "capacity_override": 1,
@@ -45,7 +45,7 @@
       "playoff_type": 0,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 12,
+      "last_scored_leg": 13,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -86,7 +86,6 @@
     "season": "2026",
     "season_type": "regular",
     "sport": "nfl",
-    "last_message_id": "1433530364684414976",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -132,20 +131,23 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
+    "last_message_id": "1436067003772178432",
     "last_author_avatar": null,
-    "draft_id": "1402459239049379840",
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796142781949,
+    "last_message_time": 1796747563836,
     "last_pinned_message_id": null,
+    "draft_id": "1402459239049379840",
     "last_read_id": null,
     "previous_league_id": null,
     "bracket_id": null,
     "bracket_overrides_id": null,
     "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -164,13 +166,11 @@
       "BN",
       "BN"
     ],
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 8
   },
   "nfl_state": {
-    "week": 13,
-    "leg": 13,
+    "week": 14,
+    "leg": 14,
     "season": "2026",
     "season_type": "regular",
     "league_season": "2026",
@@ -384,8 +384,8 @@
       "keepers": null,
       "league_id": "1402459237195448320",
       "metadata": {
-        "record": "WWLLLWWLWLLW",
-        "streak": "1W"
+        "record": "WWLLLWWLWLLWL",
+        "streak": "1L"
       },
       "owner_id": "1402458960828600320",
       "player_map": null,
@@ -410,13 +410,13 @@
       "reserve": null,
       "roster_id": 1,
       "settings": {
-        "fpts": 1457,
-        "fpts_against": 1464,
-        "fpts_against_decimal": 30,
-        "fpts_decimal": 0,
-        "losses": 6,
-        "ppts": 1794,
-        "ppts_decimal": 46,
+        "fpts": 1501,
+        "fpts_against": 1542,
+        "fpts_against_decimal": 56,
+        "fpts_decimal": 20,
+        "losses": 7,
+        "ppts": 1889,
+        "ppts_decimal": 22,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
@@ -441,8 +441,8 @@
       "keepers": null,
       "league_id": "1402459237195448320",
       "metadata": {
-        "record": "LLWLLLLLLLLL",
-        "streak": "9L"
+        "record": "LLWLLLLLLLLLW",
+        "streak": "1W"
       },
       "owner_id": "1402464195324194816",
       "player_map": null,
@@ -467,18 +467,18 @@
       "reserve": null,
       "roster_id": 2,
       "settings": {
-        "fpts": 1021,
-        "fpts_against": 1424,
-        "fpts_against_decimal": 58,
-        "fpts_decimal": 72,
+        "fpts": 1094,
+        "fpts_against": 1487,
+        "fpts_against_decimal": 28,
+        "fpts_decimal": 52,
         "losses": 11,
-        "ppts": 1496,
-        "ppts_decimal": 48,
+        "ppts": 1607,
+        "ppts_decimal": 58,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
         "waiver_position": 4,
-        "wins": 1
+        "wins": 2
       },
       "starters": [
         "6904",
@@ -498,8 +498,8 @@
       "keepers": null,
       "league_id": "1402459237195448320",
       "metadata": {
-        "record": "WWWWWWWLLWWL",
-        "streak": "1L"
+        "record": "WWWWWWWLLWWLL",
+        "streak": "2L"
       },
       "owner_id": "1402464714755178496",
       "player_map": null,
@@ -527,13 +527,13 @@
       ],
       "roster_id": 3,
       "settings": {
-        "fpts": 1458,
-        "fpts_against": 1287,
-        "fpts_against_decimal": 88,
-        "fpts_decimal": 28,
-        "losses": 3,
-        "ppts": 1672,
-        "ppts_decimal": 58,
+        "fpts": 1520,
+        "fpts_against": 1360,
+        "fpts_against_decimal": 68,
+        "fpts_decimal": 98,
+        "losses": 4,
+        "ppts": 1756,
+        "ppts_decimal": 28,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
@@ -558,8 +558,8 @@
       "keepers": null,
       "league_id": "1402459237195448320",
       "metadata": {
-        "record": "WLLLWLLWLLLW",
-        "streak": "1W"
+        "record": "WLLLWLLWLLLWW",
+        "streak": "2W"
       },
       "owner_id": "1402465986984050688",
       "player_map": null,
@@ -587,18 +587,18 @@
       ],
       "roster_id": 4,
       "settings": {
-        "fpts": 1040,
-        "fpts_against": 1383,
-        "fpts_against_decimal": 74,
-        "fpts_decimal": 2,
+        "fpts": 1118,
+        "fpts_against": 1427,
+        "fpts_against_decimal": 94,
+        "fpts_decimal": 28,
         "losses": 8,
-        "ppts": 1491,
-        "ppts_decimal": 82,
+        "ppts": 1598,
+        "ppts_decimal": 38,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
         "waiver_position": 7,
-        "wins": 4
+        "wins": 5
       },
       "starters": [
         "7523",
@@ -618,8 +618,8 @@
       "keepers": null,
       "league_id": "1402459237195448320",
       "metadata": {
-        "record": "LLWWWWWWWWWL",
-        "streak": "1L"
+        "record": "LLWWWWWWWWWLW",
+        "streak": "1W"
       },
       "owner_id": "1402466299933626368",
       "player_map": null,
@@ -644,18 +644,18 @@
       "reserve": null,
       "roster_id": 5,
       "settings": {
-        "fpts": 1588,
-        "fpts_against": 1176,
+        "fpts": 1714,
+        "fpts_against": 1251,
         "fpts_against_decimal": 2,
-        "fpts_decimal": 4,
+        "fpts_decimal": 58,
         "losses": 3,
-        "ppts": 2025,
-        "ppts_decimal": 54,
+        "ppts": 2171,
+        "ppts_decimal": 68,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
         "waiver_position": 1,
-        "wins": 9
+        "wins": 10
       },
       "starters": [
         "6770",
@@ -675,8 +675,8 @@
       "keepers": null,
       "league_id": "1402459237195448320",
       "metadata": {
-        "record": "LWWWLLLWWWWW",
-        "streak": "5W"
+        "record": "LWWWLLLWWWWWL",
+        "streak": "1L"
       },
       "owner_id": "994670168720617472",
       "player_map": null,
@@ -704,13 +704,13 @@
       ],
       "roster_id": 6,
       "settings": {
-        "fpts": 1641,
-        "fpts_against": 1350,
-        "fpts_against_decimal": 42,
-        "fpts_decimal": 28,
-        "losses": 4,
-        "ppts": 1857,
-        "ppts_decimal": 66,
+        "fpts": 1745,
+        "fpts_against": 1455,
+        "fpts_against_decimal": 60,
+        "fpts_decimal": 90,
+        "losses": 5,
+        "ppts": 1976,
+        "ppts_decimal": 68,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
@@ -720,7 +720,7 @@
       "starters": [
         "8183",
         "9221",
-        "12490",
+        "10219",
         "12519",
         "7569",
         "1466",
@@ -735,8 +735,8 @@
       "keepers": null,
       "league_id": "1402459237195448320",
       "metadata": {
-        "record": "LLLLLLLWLWLL",
-        "streak": "2L"
+        "record": "LLLLLLLWLWLLL",
+        "streak": "3L"
       },
       "owner_id": "469028638587613184",
       "player_map": null,
@@ -761,13 +761,13 @@
       "reserve": null,
       "roster_id": 7,
       "settings": {
-        "fpts": 958,
-        "fpts_against": 1264,
-        "fpts_against_decimal": 46,
+        "fpts": 1033,
+        "fpts_against": 1391,
+        "fpts_against_decimal": 0,
         "fpts_decimal": 6,
-        "losses": 10,
-        "ppts": 1380,
-        "ppts_decimal": 80,
+        "losses": 11,
+        "ppts": 1502,
+        "ppts_decimal": 50,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
@@ -792,8 +792,8 @@
       "keepers": null,
       "league_id": "1402459237195448320",
       "metadata": {
-        "record": "WWLWWWWLWLWW",
-        "streak": "2W"
+        "record": "WWLWWWWLWLWWW",
+        "streak": "3W"
       },
       "owner_id": "1402895654463807488",
       "player_map": null,
@@ -818,18 +818,18 @@
       "reserve": null,
       "roster_id": 8,
       "settings": {
-        "fpts": 1476,
-        "fpts_against": 1289,
-        "fpts_against_decimal": 12,
-        "fpts_decimal": 12,
+        "fpts": 1581,
+        "fpts_against": 1393,
+        "fpts_against_decimal": 74,
+        "fpts_decimal": 30,
         "losses": 3,
-        "ppts": 1872,
-        "ppts_decimal": 96,
+        "ppts": 2030,
+        "ppts_decimal": 24,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
         "waiver_position": 5,
-        "wins": 9
+        "wins": 10
       },
       "starters": [
         "4984",
@@ -868,7 +868,7 @@
       ],
       "roster_id": 1,
       "custom_points": null,
-      "matchup_id": 1,
+      "matchup_id": 2,
       "starters": [
         "11564",
         "12527",
@@ -932,29 +932,9 @@
       ],
       "roster_id": 2,
       "custom_points": null,
-      "matchup_id": 3,
-      "starters": [
-        "6904",
-        "4866",
-        "8155",
-        "9493",
-        "8112",
-        "4217",
-        "8148",
-        "5927",
-        "DEN"
-      ],
-      "starters_points": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
+      "matchup_id": 2,
+      "starters": null,
+      "starters_points": [],
       "players_points": {
         "12474": 0.0,
         "4217": 0.0,
@@ -997,7 +977,7 @@
       ],
       "roster_id": 3,
       "custom_points": null,
-      "matchup_id": 3,
+      "matchup_id": 4,
       "starters": [
         "11566",
         "4034",
@@ -1128,7 +1108,7 @@
       ],
       "roster_id": 5,
       "custom_points": null,
-      "matchup_id": 2,
+      "matchup_id": 1,
       "starters": [
         "6770",
         "8138",
@@ -1197,7 +1177,7 @@
       "starters": [
         "8183",
         "9221",
-        "12490",
+        "10219",
         "12519",
         "7569",
         "1466",
@@ -1258,29 +1238,9 @@
       ],
       "roster_id": 7,
       "custom_points": null,
-      "matchup_id": 2,
-      "starters": [
-        "4881",
-        "3198",
-        "9226",
-        "7564",
-        "11635",
-        "10859",
-        "5892",
-        "12512",
-        "LAR"
-      ],
-      "starters_points": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
+      "matchup_id": 3,
+      "starters": null,
+      "starters_points": [],
       "players_points": {
         "10236": 0.0,
         "10859": 0.0,
@@ -1322,16 +1282,16 @@
       ],
       "roster_id": 8,
       "custom_points": null,
-      "matchup_id": 4,
+      "matchup_id": 3,
       "starters": [
         "4984",
-        "8150",
-        "7611",
+        "6813",
+        "4147",
         "6786",
         "2449",
-        "12506",
+        "12517",
         "2216",
-        "11586",
+        "9487",
         "CIN"
       ],
       "starters_points": [
@@ -1368,10 +1328,10 @@
   "transactions": [],
   "traded_picks": [],
   "previous_week": {
-    "week": 12,
+    "week": 13,
     "matchups": [
       {
-        "points": 147.4,
+        "points": 44.2,
         "players": [
           "11564",
           "11624",
@@ -1392,7 +1352,7 @@
         ],
         "roster_id": 1,
         "custom_points": null,
-        "matchup_id": 2,
+        "matchup_id": 1,
         "starters": [
           "11564",
           "12527",
@@ -1406,36 +1366,36 @@
         ],
         "starters_points": [
           0.0,
-          13.8,
-          29.2,
-          21.6,
-          28.2,
-          12.3,
           0.0,
-          33.3,
-          9.0
+          3.5,
+          12.1,
+          2.0,
+          0.0,
+          19.0,
+          7.6,
+          0.0
         ],
         "players_points": {
           "11564": 0.0,
-          "11624": 0.0,
-          "11646": 28.2,
-          "12501": 4.9,
-          "12507": 19.9,
-          "12514": 20.4,
-          "12518": 12.3,
-          "12527": 13.8,
-          "12533": 15.7,
-          "13286": 4.4,
-          "6790": 29.2,
-          "6797": 0.0,
-          "7547": 21.6,
-          "7588": 33.3,
-          "8151": 0.0,
-          "BAL": 9.0
+          "11624": 8.5,
+          "11646": 2.0,
+          "12501": 25.6,
+          "12507": 4.9,
+          "12514": 10.7,
+          "12518": 0.0,
+          "12527": 0.0,
+          "12533": 11.9,
+          "13286": 0.0,
+          "6790": 3.5,
+          "6797": 6.96,
+          "7547": 12.1,
+          "7588": 7.6,
+          "8151": 19.0,
+          "BAL": 0.0
         }
       },
       {
-        "points": 54.3,
+        "points": 72.8,
         "players": [
           "12474",
           "4217",
@@ -1456,12 +1416,12 @@
         ],
         "roster_id": 2,
         "custom_points": null,
-        "matchup_id": 4,
+        "matchup_id": 3,
         "starters": [
           "6904",
           "4866",
           "8155",
-          "0",
+          "9493",
           "8112",
           "4217",
           "8148",
@@ -1470,36 +1430,36 @@
         ],
         "starters_points": [
           0.0,
-          0.7,
-          2.3,
+          23.8,
           0.0,
-          16.8,
-          13.5,
-          14.0,
           0.0,
-          7.0
+          22.8,
+          14.8,
+          3.4,
+          0.0,
+          8.0
         ],
         "players_points": {
-          "12474": 8.8,
-          "4217": 13.5,
-          "4866": 0.7,
-          "5045": 1.4,
+          "12474": 7.9,
+          "4217": 14.8,
+          "4866": 23.8,
+          "5045": 0.0,
           "5849": 0.0,
           "5927": 0.0,
-          "5967": 14.2,
+          "5967": 11.7,
           "6806": 0.0,
           "6904": 0.0,
-          "8112": 16.8,
-          "8131": 4.0,
-          "8136": 2.6,
-          "8148": 14.0,
-          "8155": 2.3,
+          "8112": 22.8,
+          "8131": 18.7,
+          "8136": 0.0,
+          "8148": 3.4,
+          "8155": 0.0,
           "9493": 0.0,
-          "DEN": 7.0
+          "DEN": 8.0
         }
       },
       {
-        "points": 105.9,
+        "points": 62.7,
         "players": [
           "11566",
           "11581",
@@ -1521,7 +1481,7 @@
         ],
         "roster_id": 3,
         "custom_points": null,
-        "matchup_id": 2,
+        "matchup_id": 3,
         "starters": [
           "11566",
           "4034",
@@ -1534,38 +1494,38 @@
           "JAX"
         ],
         "starters_points": [
-          8.1,
-          19.1,
-          2.6,
-          26.8,
-          11.7,
+          0.4,
+          24.8,
           0.0,
-          19.9,
-          13.7,
-          4.0
+          5.2,
+          4.7,
+          1.3,
+          1.9,
+          22.4,
+          2.0
         ],
         "players_points": {
-          "11566": 8.1,
-          "11581": 2.6,
-          "11632": 11.7,
-          "12526": 13.7,
+          "11566": 0.4,
+          "11581": 0.0,
+          "11632": 4.7,
+          "12526": 22.4,
           "12529": 0.0,
-          "13414": 0.6,
-          "4034": 19.1,
-          "4037": 8.9,
+          "13414": 4.1,
+          "4034": 24.8,
+          "4037": 5.4,
           "4137": 0.0,
-          "5850": 0.0,
-          "7002": 0.0,
-          "7021": 6.4,
-          "8144": 19.9,
-          "8408": 13.5,
-          "9488": 26.8,
-          "9997": 22.0,
-          "JAX": 4.0
+          "5850": 10.7,
+          "7002": 1.3,
+          "7021": 0.3,
+          "8144": 1.9,
+          "8408": 11.5,
+          "9488": 5.2,
+          "9997": 0.0,
+          "JAX": 2.0
         }
       },
       {
-        "points": 90.32,
+        "points": 78.26,
         "players": [
           "10213",
           "11604",
@@ -1600,38 +1560,38 @@
           "GB"
         ],
         "starters_points": [
-          16.42,
-          26.3,
-          11.9,
-          15.5,
-          11.4,
+          13.56,
+          15.2,
+          13.4,
           0.0,
-          3.5,
-          2.3,
-          3.0
+          0.0,
+          0.0,
+          7.5,
+          16.6,
+          12.0
         ],
         "players_points": {
-          "10213": 3.4,
+          "10213": 0.0,
           "11604": 0.0,
-          "11625": 15.5,
+          "11625": 0.0,
           "12493": 0.0,
-          "12509": 11.7,
+          "12509": 2.9,
           "13417": 0.0,
-          "4983": 3.5,
+          "4983": 7.5,
           "5859": 0.0,
-          "7523": 16.42,
-          "7543": 11.9,
-          "8132": 16.6,
-          "8146": 11.4,
-          "9500": 2.3,
-          "9502": 10.4,
-          "9509": 26.3,
-          "GB": 3.0,
-          "PIT": 28.0
+          "7523": 13.56,
+          "7543": 13.4,
+          "8132": 21.8,
+          "8146": 0.0,
+          "9500": 16.6,
+          "9502": 6.5,
+          "9509": 15.2,
+          "GB": 12.0,
+          "PIT": 7.0
         }
       },
       {
-        "points": 124.44,
+        "points": 126.54,
         "players": [
           "11584",
           "5022",
@@ -1652,7 +1612,7 @@
         ],
         "roster_id": 5,
         "custom_points": null,
-        "matchup_id": 3,
+        "matchup_id": 2,
         "starters": [
           "6770",
           "8138",
@@ -1665,37 +1625,37 @@
           "TB"
         ],
         "starters_points": [
-          19.14,
-          19.5,
-          29.7,
-          15.4,
-          11.7,
-          18.7,
+          11.24,
+          14.3,
+          20.8,
+          40.9,
+          5.3,
+          13.4,
           0.0,
-          10.3,
-          0.0
+          10.6,
+          10.0
         ],
         "players_points": {
-          "11584": 29.7,
-          "5022": 1.9,
-          "5846": 12.6,
-          "6770": 19.14,
-          "6794": 15.4,
+          "11584": 20.8,
+          "5022": 0.0,
+          "5846": 9.9,
+          "6770": 11.24,
+          "6794": 40.9,
           "6801": 0.0,
-          "7526": 10.3,
-          "7594": 44.0,
-          "8130": 18.7,
-          "8137": 11.7,
-          "8138": 19.5,
-          "8228": 5.6,
-          "8676": 0.0,
-          "9756": 0.0,
-          "HOU": 3.0,
-          "TB": 0.0
+          "7526": 10.6,
+          "7594": 13.2,
+          "8130": 13.4,
+          "8137": 5.3,
+          "8138": 14.3,
+          "8228": 11.7,
+          "8676": 4.2,
+          "9756": 6.1,
+          "HOU": 6.0,
+          "TB": 10.0
         }
       },
       {
-        "points": 177.96,
+        "points": 104.62,
         "players": [
           "10219",
           "10229",
@@ -1717,51 +1677,51 @@
         ],
         "roster_id": 6,
         "custom_points": null,
-        "matchup_id": 3,
+        "matchup_id": 4,
         "starters": [
-          "4046",
+          "8183",
           "9221",
-          "9224",
+          "10219",
           "12519",
           "7569",
           "1466",
-          "10219",
+          "10229",
           "7525",
           "MIN"
         ],
         "starters_points": [
-          7.16,
-          48.2,
-          4.0,
-          7.5,
-          16.2,
-          11.1,
-          21.8,
-          43.0,
-          19.0
+          29.32,
+          23.5,
+          3.2,
+          8.5,
+          4.5,
+          6.4,
+          9.2,
+          16.0,
+          4.0
         ],
         "players_points": {
-          "10219": 21.8,
-          "10229": 3.9,
+          "10219": 3.2,
+          "10229": 9.2,
           "12490": 0.0,
-          "12519": 7.5,
-          "12540": 8.9,
+          "12519": 8.5,
+          "12540": 0.0,
           "13276": 0.0,
-          "13281": 6.8,
-          "13346": 0.0,
-          "1466": 11.1,
-          "4046": 7.16,
-          "7525": 43.0,
-          "7569": 16.2,
-          "8183": 0.0,
-          "9221": 48.2,
-          "9224": 4.0,
-          "DET": 6.0,
-          "MIN": 19.0
+          "13281": 5.8,
+          "13346": 2.9,
+          "1466": 6.4,
+          "4046": 15.2,
+          "7525": 16.0,
+          "7569": 4.5,
+          "8183": 29.32,
+          "9221": 23.5,
+          "9224": 10.3,
+          "DET": 10.0,
+          "MIN": 4.0
         }
       },
       {
-        "points": 47.8,
+        "points": 75.0,
         "players": [
           "10236",
           "10859",
@@ -1782,7 +1742,7 @@
         ],
         "roster_id": 7,
         "custom_points": null,
-        "matchup_id": 1,
+        "matchup_id": 2,
         "starters": [
           "4881",
           "3198",
@@ -1792,40 +1752,40 @@
           "10859",
           "5892",
           "12512",
-          "0"
+          "LAR"
         ],
         "starters_points": [
           0.0,
-          9.6,
           0.0,
-          2.5,
-          5.8,
-          14.4,
-          6.9,
-          8.6,
-          0.0
+          0.0,
+          29.2,
+          17.2,
+          5.3,
+          7.9,
+          10.4,
+          5.0
         ],
         "players_points": {
-          "10236": 3.3,
-          "10859": 14.4,
-          "11631": 1.7,
-          "11635": 5.8,
-          "12489": 0.0,
+          "10236": 14.1,
+          "10859": 5.3,
+          "11631": 0.0,
+          "11635": 17.2,
+          "12489": 17.6,
           "12508": 0.0,
-          "12512": 8.6,
+          "12512": 10.4,
           "2133": 0.0,
-          "3198": 9.6,
+          "3198": 0.0,
           "4881": 0.0,
-          "5892": 6.9,
-          "7564": 2.5,
+          "5892": 7.9,
+          "7564": 29.2,
           "8142": 0.0,
-          "8167": 16.5,
+          "8167": 20.3,
           "9226": 0.0,
-          "LAR": 12.0
+          "LAR": 5.0
         }
       },
       {
-        "points": 92.24,
+        "points": 105.18,
         "players": [
           "11586",
           "11620",
@@ -1849,43 +1809,43 @@
         "matchup_id": 4,
         "starters": [
           "4984",
-          "6813",
-          "4147",
+          "8150",
+          "7611",
           "6786",
           "2449",
-          "12517",
+          "12506",
           "2216",
-          "9487",
+          "11586",
           "CIN"
         ],
         "starters_points": [
-          5.54,
-          32.9,
-          6.4,
-          20.4,
-          13.6,
-          -0.5,
-          5.9,
-          0.0,
-          8.0
+          22.68,
+          2.5,
+          15.6,
+          20.9,
+          6.0,
+          11.1,
+          9.4,
+          13.0,
+          4.0
         ],
         "players_points": {
-          "11586": 28.5,
-          "11620": 26.7,
-          "12506": 10.9,
-          "12517": -0.5,
-          "13279": 22.1,
+          "11586": 13.0,
+          "11620": 29.9,
+          "12506": 11.1,
+          "12517": 0.0,
+          "13279": 30.7,
           "13287": 0.0,
-          "2216": 5.9,
-          "2449": 13.6,
-          "4147": 6.4,
-          "4984": 5.54,
-          "6786": 20.4,
-          "6813": 32.9,
-          "7611": 42.0,
-          "8150": 16.5,
+          "2216": 9.4,
+          "2449": 6.0,
+          "4147": 5.7,
+          "4984": 22.68,
+          "6786": 20.9,
+          "6813": 0.0,
+          "7611": 15.6,
+          "8150": 2.5,
           "9487": 0.0,
-          "CIN": 8.0
+          "CIN": 4.0
         }
       }
     ],
@@ -5395,7 +5355,7 @@
       ],
       "team": "WAS",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Out"
     },
     "11581": {
       "player_id": "11581",
@@ -5408,7 +5368,7 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Out"
     },
     "11583": {
       "player_id": "11583",
@@ -5420,8 +5380,8 @@
         "RB"
       ],
       "team": "CAR",
-      "status": "Inactive",
-      "injury_status": "IR"
+      "status": "Active",
+      "injury_status": null
     },
     "11584": {
       "player_id": "11584",
@@ -5590,7 +5550,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     "12489": {
       "player_id": "12489",
@@ -5602,8 +5562,8 @@
         "RB"
       ],
       "team": "DEN",
-      "status": "Inactive",
-      "injury_status": "IR"
+      "status": "Active",
+      "injury_status": null
     },
     "12490": {
       "player_id": "12490",
@@ -5616,7 +5576,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     "12493": {
       "player_id": "12493",
@@ -5642,7 +5602,7 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     "12506": {
       "player_id": "12506",
@@ -5707,7 +5667,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     "12514": {
       "player_id": "12514",
@@ -5823,8 +5783,8 @@
         "WR"
       ],
       "team": "TEN",
-      "status": "Active",
-      "injury_status": null
+      "status": "Inactive",
+      "injury_status": "IR"
     },
     "13276": {
       "player_id": "13276",
@@ -5876,7 +5836,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Out"
     },
     "13287": {
       "player_id": "13287",
@@ -5928,7 +5888,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     "13414": {
       "player_id": "13414",
@@ -6058,7 +6018,7 @@
       ],
       "team": "TB",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     "4046": {
       "player_id": "4046",
@@ -6110,7 +6070,7 @@
       ],
       "team": "LAR",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     "4217": {
       "player_id": "4217",
@@ -6136,7 +6096,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     "4881": {
       "player_id": "4881",
@@ -6188,7 +6148,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     "5045": {
       "player_id": "5045",
@@ -6240,7 +6200,7 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     "5859": {
       "player_id": "5859",
@@ -6305,7 +6265,7 @@
       ],
       "team": "CIN",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     "6786": {
       "player_id": "6786",
@@ -6318,7 +6278,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     "6790": {
       "player_id": "6790",
@@ -6357,7 +6317,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     "6801": {
       "player_id": "6801",
@@ -6370,7 +6330,7 @@
       ],
       "team": "CIN",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     "6806": {
       "player_id": "6806",
@@ -6381,7 +6341,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": "DEN",
+      "team": "JAX",
       "status": "Active",
       "injury_status": null
     },
@@ -6422,7 +6382,7 @@
       ],
       "team": "NO",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     "7021": {
       "player_id": "7021",
@@ -6435,7 +6395,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Out"
     },
     "7523": {
       "player_id": "7523",
@@ -6461,7 +6421,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     "7526": {
       "player_id": "7526",
@@ -6538,8 +6498,8 @@
         "RB"
       ],
       "team": "TB",
-      "status": "Active",
-      "injury_status": "Questionable"
+      "status": "Inactive",
+      "injury_status": "IR"
     },
     "7569": {
       "player_id": "7569",
@@ -6565,7 +6525,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     "7594": {
       "player_id": "7594",
@@ -6604,7 +6564,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     "8126": {
       "player_id": "8126",
@@ -6760,7 +6720,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     "8150": {
       "player_id": "8150",
@@ -6812,7 +6772,7 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     "8183": {
       "player_id": "8183",
@@ -6825,7 +6785,7 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": null
     },
     "8228": {
       "player_id": "8228",
@@ -6877,7 +6837,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     "9224": {
       "player_id": "9224",
@@ -6929,7 +6889,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Questionable"
+      "injury_status": "Out"
     },
     "9488": {
       "player_id": "9488",
@@ -6981,7 +6941,7 @@
       ],
       "team": "HOU",
       "status": "Active",
-      "injury_status": null
+      "injury_status": "Questionable"
     },
     "9509": {
       "player_id": "9509",
